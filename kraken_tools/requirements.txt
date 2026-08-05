@@ -1,0 +1,7 @@
+# Kraken Tools runtime dependencies
+PySide6>=6.5
+requests>=2.28
+GitPython>=3.1
+
+# Optional: to build a standalone executable
+# pyinstaller>=6.0
